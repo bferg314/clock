@@ -2,6 +2,8 @@
 
 A minimal, self-hosted web clock with analog and digital modes. No frameworks, no external dependencies at runtime — just a small nginx container serving static assets.
 
+Live at **<https://clock.tinyibex.com>**.
+
 ---
 
 ## Features
@@ -100,7 +102,7 @@ Every pull request runs the test suite and a production build via [GitHub Action
 
 See [DOCKER.md](DOCKER.md) for full Docker, Compose, and GitHub Actions instructions.
 
-Quick start with Docker Compose (after updating the image name):
+Quick start with Docker Compose:
 
 ```bash
 docker compose up -d
